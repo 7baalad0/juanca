@@ -1,0 +1,29 @@
+<script setup>
+import NavBar from './components/NavBar.vue'
+import FooTer from './components/FooTer.vue'
+</script>
+
+<template>
+  <!-- contenedor padre a 80% y centrado -->
+  <div id="app">
+    <NavBar />   <!-- Fijo arriba, pero dentro del 80% -->
+    <main class="flex-grow-1 overflow-auto">
+      <router-view />
+    </main>
+    <FooTer />  <!-- Fijo abajo, pero dentro del 80% -->
+  </div>
+</template>
+
+
+
+
+<style scoped>
+#app {
+  max-width: 80%;
+  margin: 0 auto;       /* centra horizontalmente */
+  height: 100vh;        /* equivalente a vh-100 */
+  display: flex;
+  flex-direction: column;
+}
+
+</style>
